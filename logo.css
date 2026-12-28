@@ -1,0 +1,7 @@
+/* Identitate vizuală și logo salon */
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:48px;height:48px;display:grid;place-items:center;border:1px solid #dc8bc8;border-radius:50%;background:radial-gradient(circle,#4b173e,#170b18 72%);color:#ffd4f1;font:600 19px 'Playfair Display',serif;box-shadow:0 0 16px #ec54c455,inset 0 0 12px #ec54c422;position:relative}
+.brand-mark:after{content:"";position:absolute;inset:4px;border:1px solid #e8a4d5;border-radius:50%;opacity:.55}
+.brand b{font:600 16px 'Playfair Display',serif;letter-spacing:.1px}
+.brand small{display:block;color:#d98bc4;font-size:8px;letter-spacing:2px;margin-top:4px}
+.site-logo{width:min(100%,360px);height:auto;display:block;filter:drop-shadow(0 0 12px #f25acb55)}
